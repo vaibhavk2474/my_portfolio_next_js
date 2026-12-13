@@ -98,8 +98,8 @@ const educationData: TimelineItem[] = [
 export default function Experience() {
 	return (
 		<div id="experience">
-			<TimelineSection title="Experience" subtitle="My professional journey" items={experienceData} />;
-			<TimelineSection mode="education" title="Education" subtitle="My academic background" items={educationData} />;
+			<TimelineSection mode="experience" title="Experience" subtitle="My professional journey" items={experienceData} />
+			<TimelineSection mode="education" title="Education" subtitle="My academic background" items={educationData} />
 		</div>
 	);
 }

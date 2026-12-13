@@ -9,7 +9,7 @@
 	margin: 0 auto;
 	margin-top: 3.5rem;
 }
-.timeline.middleTimeline {
+.timeline.timelineSpace {
 	max-width: 600px;
 }
 
@@ -18,7 +18,7 @@
 	padding-left: 70px;
 	margin-bottom: 40px;
 }
-.timelineItem.middleTimelineItem {
+.timelineItem.timelineSpaceItem {
 	padding-left: 0;
 	margin-bottom: 50px;
 }
@@ -100,9 +100,22 @@
 	gap: 8px;
 }
 
+.middleTitleRow {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+}
+.middleInfoRow {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+}
+
 .cardTitle {
 	font-size: 2rem;
-	font-weight: 700;
+	font-weight: 500;
 	color: #000;
 	margin-bottom: 8px;
 }
@@ -123,7 +136,7 @@
 	align-items: center;
 
 	color: #273138;
-	font-weight: 600;
+	font-weight: 500;
 	text-decoration: none;
 }
 
@@ -175,7 +188,7 @@
 	font-weight: 500;
 }
 
-@media (max-width: 768px) {
+@media (min-width: 0px) and (max-width: 767px) {
 	.timelineItem {
 		padding-left: 50px;
 	}
@@ -197,6 +210,57 @@
 	}
 
 	.cardTitle {
-		font-size: 1.5rem;
+		font-size: 1.9rem;
+	}
+}
+@media (min-width: 768px) {
+	.timeline.timelineSpace:not(.education) {
+		max-width: 1200px;
+	}
+	.timelineItem.timelineSpaceItem:not(.education .timelineItem.timelineSpaceItem) {
+		padding-left: 70px;
+		margin-bottom: 40px;
+	}
+
+	.line.middleLine:not(.education .line.middleLine) {
+		position: absolute;
+		left: 20px;
+		top: 28px;
+		width: 3px;
+		height: calc(100% + 40px);
+		background: #273138;
+	}
+
+	.dot.middleDot:not(.education .dot.middleDot) {
+		left: 9px;
+		top: 14px;
+	}
+	.line.middleLine.lineFaded:not(.education .line.middleLine.lineFaded) {
+		height: calc(100% / 2 + 40px);
+		background: linear-gradient(to bottom, #273138 0%, #273138 30%, rgba(39, 49, 56, 0.3) 70%, rgba(255, 255, 255, 0) 100%);
+	}
+
+	.middleTitleRow:not(.education .middleTitleRow) {
+		display: flex;
+		flex-direction: column;
+		align-items: start;
+		gap: 8px;
+	}
+	.middleInfoRow:not(.education .middleInfoRow) {
+		display: flex;
+		flex-direction: column-reverse;
+		align-items: start;
+		gap: 8px;
+	}
+
+	.cardHeader.middleCardHeader:not(.education .cardHeader.middleCardHeader) {
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		gap: 8px;
+	}
+
+	.cardTitle {
+		font-size: 2rem;
 	}
 }

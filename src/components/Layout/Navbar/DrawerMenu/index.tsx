@@ -19,7 +19,7 @@ import ThemeSwitch from "../ThemeSwitch";
 import ResumeDownloadLinkBtn from "@/components/UI/ResumeDownloadLink";
 
 const CustomDiv = styled("div")({
-	"@media (min-width:601px)": {
+	"@media (min-width: 768px)": {
 		display: "none",
 	},
 });
