@@ -64,6 +64,10 @@ const tech_stack_list = [
 		img: "/mongodb.svg",
 	},
 	{
+		name: "PostgreSQL",
+		img: "/postgresql-icon.svg",
+	},
+	{
 		name: "Aws",
 		img: "/aws.svg",
 	},
@@ -78,6 +82,10 @@ const tech_stack_list = [
 	{
 		name: "VS Code",
 		img: "/vscode.svg",
+	},
+	{
+		name: "Docker",
+		img: "/docker.svg",
 	},
 ];
 

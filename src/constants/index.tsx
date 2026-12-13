@@ -35,3 +35,7 @@ export const MENU_LINKS = [
 
 export const GITHUB_LINK = "https://github.com/vaibhavk2474";
 export const LINKDIN_LINK = "https://www.linkedin.com/in/vaibhav-k-6a90851a7";
+
+export const RESUME_TO_DOWNLOAD = "Vaibhav_Kumar_Software_Engineer_Resume.pdf";
+
+export const ProfileImage = "/images/Vaibhav Kumar Gaihnoliya Profile Photo .jpg";

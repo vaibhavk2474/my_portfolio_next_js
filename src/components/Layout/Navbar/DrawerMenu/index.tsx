@@ -13,7 +13,7 @@ import MailIcon from "@mui/icons-material/Mail";
 import MenuIcon from "@mui/icons-material/Menu";
 import { styled } from "@mui/material";
 import Link from "next/link";
-import { MENU_LINKS } from "@/constants";
+import { MENU_LINKS, RESUME_TO_DOWNLOAD } from "@/constants";
 import DownloadIcon from "@/icons/DownloadIcon";
 import ThemeSwitch from "../ThemeSwitch";
 import ResumeDownloadLinkBtn from "@/components/UI/ResumeDownloadLink";
@@ -29,6 +29,7 @@ const MenuIconCustom = styled(MenuIcon)({
 	width: "3rem",
 	height: "3rem",
 });
+
 const CustomListItem = styled(ListItem)({
 	padding: "1rem 2rem",
 
@@ -93,7 +94,7 @@ export default function DrawerMenu() {
 			</Box>
 
 			<DownloadBtnCustom>
-				<ResumeDownloadLinkBtn title="Resume" link={"/pdfs/VAIBHAV_KUMAR_FlowCV_Resume_2026-07-09.pdf"} target="_blank" />
+				<ResumeDownloadLinkBtn title="Resume" link={`/pdfs/${RESUME_TO_DOWNLOAD}`} target="_blank" />
 			</DownloadBtnCustom>
 		</Box>
 	);

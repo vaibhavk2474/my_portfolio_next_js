@@ -4,6 +4,7 @@ import React from "react";
 import styles from "./home.module.css";
 import Image from "next/image";
 import { ReactTyped } from "react-typed";
+import { ProfileImage } from "@/constants";
 
 function Home() {
 	return (
@@ -13,11 +14,11 @@ function Home() {
 				My name is <br />
 				<span className={styles.colored}>Vaibhav Kumar</span> <br />I am{" "}
 				<span className={styles.colored}>
-					<ReactTyped strings={["Software Engineer", "Frontend Developer", "ReactJs Developer", "NextJs Developer", ]} typeSpeed={60} backSpeed={60} loop></ReactTyped>
+					<ReactTyped strings={["Software Engineer", "Full Stack Developer", "Frontend Developer", "ReactJs Developer", "NextJs Developer"]} typeSpeed={60} backSpeed={60} loop></ReactTyped>
 				</span>
 			</h1>
 			<div className={styles.profile_img_box}>
-				<Image className={styles.profile_img} src={"/images/profile-pic.jpg"} alt="profile-pic" height={400} width={400} />
+				<Image className={styles.profile_img} src={ProfileImage} alt="profile-pic" height={400} width={400} />
 			</div>
 		</section>
 	);

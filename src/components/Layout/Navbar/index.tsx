@@ -6,7 +6,7 @@ import GithubIcon from "@/icons/GithubIcon";
 import LinkdinIcon from "@/icons/LinkdinIcon";
 import Link from "next/link";
 import DrawerMenu from "./DrawerMenu";
-import { GITHUB_LINK, LINKDIN_LINK, MENU_LINKS } from "@/constants";
+import { GITHUB_LINK, LINKDIN_LINK, MENU_LINKS, RESUME_TO_DOWNLOAD } from "@/constants";
 import ThemeSwitch from "./ThemeSwitch";
 import LogoImage from "../../UI/LogoImage";
 import ResumeDownloadLinkBtn from "../../UI/ResumeDownloadLink";
@@ -46,7 +46,7 @@ function Navbar() {
 							</a>
 						</li>
 						<li className={`${style.social_list_item}`}>
-							<ResumeDownloadLinkBtn title="Resume" link={"/pdfs/VAIBHAV_KUMAR_FlowCV_Resume_2026-07-09.pdf"} target="_blank" />
+							<ResumeDownloadLinkBtn title="Resume" link={`/pdfs/${RESUME_TO_DOWNLOAD}`} target="_blank" />
 						</li>
 						{/* <li className={`${style.social_list_item}`}>
 							<ResumeDownloadLinkBtn title="Resume Builder" link={"/resume-builder"} />

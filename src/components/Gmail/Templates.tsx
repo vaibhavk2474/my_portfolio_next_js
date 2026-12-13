@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import styles from "./styles.module.css";
 import { TemplateType } from "./types";
+import { RESUME_TO_DOWNLOAD } from "@/constants";
 
 const templates: TemplateType[] = [
 	{
@@ -39,7 +40,7 @@ Thank you`,
         <p>Vaibhav Kumar</p>
         <p><a rel="noopener noreferrer nofollow" href="tel:(809)%20427-0183" style="color:rgb(26,115,232);text-decoration:underline" target="_blank"><u>8094270183</u></a></p>
         `,
-		filePaths: ["VAIBHAV_KUMAR_FlowCV_Resume_2026-06-09.pdf"],
+		filePaths: [RESUME_TO_DOWNLOAD],
 	},
 ];
 function Templates({ onTemplateClick }: { onTemplateClick: (template: TemplateType) => void }) {

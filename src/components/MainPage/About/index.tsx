@@ -19,11 +19,15 @@ function About() {
 					</div>
 					<div>
 						<div className={styles.about_me}>
-							Hi, I&apos;m Vaibhav 👋 I&apos;m a Frontend Software Engineer who enjoys building modern, scalable, and user-focused web applications. <br />
-							Over the past 4.5+ years, I&apos;ve worked with React.js, Next.js, TypeScript, AWS, and Salesforce to develop enterprise customer portals, blockchain platforms, and
-							cloud-based solutions. I enjoy turning complex business requirements into clean, intuitive user experiences while following best practices in performance, accessibility,
-							and maintainability. <br />
-							Outside of work, I&apos;m currently exploring AI-powered frontend applications, React Query, and advanced TypeScript to build smarter, more interactive user experiences.
+							<p>
+								Hi, I&#39;m Vaibhav &#128075; I&#39;m a Full Stack Developer with 4.5+ years of experience building scalable, user-focused web applications with React.js, Next.js,
+								TypeScript, and Node.js.
+							</p>
+							<p>
+								I&#39;ve delivered enterprise portals on AWS, Salesforce-integrated systems, payment integrations, Web3 platforms, and an AI-powered assistant using LLMs and RAG. I
+								enjoy turning complex requirements into clean, intuitive experiences, with a focus on performance and maintainability.
+							</p>
+							<p>Right now, I&#39;m exploring AI-powered frontend applications, React Query, and advanced TypeScript.</p>
 						</div>
 						{/* <TagGroup
 						items={["4.5+ Years Experience", "React.js & Next.js", "AWS & Salesforce"]}

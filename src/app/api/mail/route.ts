@@ -2,11 +2,12 @@ import nodemailer from 'nodemailer'
 import path from 'node:path';
 import { XSS_BACKEND_CONFIG } from '@/lib/sanitizeConfig';
 import xss from 'xss';
+import { RESUME_TO_DOWNLOAD } from '@/constants';
 
 
 const username = process.env.GMAIL_NODEMAILER_USERNAME
 const password = process.env.GMAIL_NODEMAILER_PASSWORD
-const filePath = path.join(process.cwd(), 'public', "pdfs", 'VAIBHAV_KUMAR_FlowCV_Resume_2026-06-09.pdf');
+const filePath = path.join(process.cwd(), 'public', "pdfs", RESUME_TO_DOWNLOAD);
 
 const transporter = nodemailer.createTransport({
   service: 'gmail',

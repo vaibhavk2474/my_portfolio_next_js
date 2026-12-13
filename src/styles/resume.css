@@ -3,3 +3,77 @@
 	padding: 0;
 	box-sizing: border-box;
 }
+
+.inner_layout-container {
+	background: #001822; /* replace with your color or CSS variable */
+	color: #fff;
+	height: 100%;
+	width: 100%;
+	max-width: 1200px;
+	margin: auto;
+}
+
+.inner_layout-mobile {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	padding: 1rem;
+}
+
+.inner_layout {
+	display: none;
+}
+
+@media (min-width: 756px) {
+	.inner_layout-container {
+		height: 100vh;
+	}
+	.inner_layout-mobile {
+		display: none;
+	}
+	.inner_layout {
+		display: grid;
+		gap: 10px;
+		padding: 1rem;
+		height: 100%;
+
+		/* grid-template-columns: 1fr;
+		grid-template-areas:
+			"nav"
+			"profile"
+			"content";
+		grid-template-rows: 60px minmax(560px, 1fr) 1fr; */
+
+		grid-template-columns: minmax(250px, 250px) minmax(0, 1fr) minmax(200px, 200px);
+		grid-template-areas: "profile content menu";
+		grid-template-rows: minmax(0, 1fr);
+	}
+}
+
+@media (min-width: 1200px) {
+	.inner_layout-container {
+		height: 100vh;
+	}
+	.inner_layout-mobile {
+		display: none;
+	}
+	.inner_layout {
+		display: grid;
+		gap: 10px;
+		padding: 1rem;
+		height: 100%;
+
+		/* grid-template-columns: 1fr;
+		grid-template-areas:
+			"nav"
+			"profile"
+			"content";
+		grid-template-rows: 60px minmax(560px, 1fr) 1fr; */
+
+		grid-template-columns: minmax(250px, 250px) minmax(0, 1fr) minmax(200px, 200px);
+		grid-template-areas:
+			"profile header header"
+			"profile content menu";
+		grid-template-rows: 110px minmax(0, 1fr);
+	}
+}

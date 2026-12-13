@@ -124,7 +124,7 @@ function Skills() {
 					LinkComponent={Link}
 					href="/resume?path=tech-stack"
 					type="button"
-					sx={{
+					sx={(theme) => ({
 						display: "block",
 						width: "max-content",
 						marginLeft: "auto",
@@ -134,7 +134,11 @@ function Skills() {
 						lineHeight: 1.4,
 						fontSize: "0.875rem",
 						textTransform: "capitalize",
-					}}
+
+						[theme.breakpoints.down("sm")]: {
+							display: "none",
+						},
+					})}
 				>
 					More...
 				</Button>

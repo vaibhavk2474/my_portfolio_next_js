@@ -1,4 +1,4 @@
-import { Box, List, ListItem, ListItemButton, ListItemIcon, ListItemText } from "@mui/material";
+import { Box, List, ListItem, ListItemButton, ListItemIcon, ListItemText, useTheme } from "@mui/material";
 import React from "react";
 import styles from "./style.module.css";
 import { MENU_LINKS } from "@/constants";
@@ -9,6 +9,8 @@ import { useSearchParams } from "next/navigation";
 function Menu() {
 	const searchParams = useSearchParams();
 	const currentPath = searchParams.get("path")?.toLowerCase();
+
+	const theme = useTheme();
 	return (
 		<Box component={"aside"} className={styles.container + " " + styles.menu}>
 			<nav aria-label="nav menu">
@@ -25,6 +27,11 @@ function Menu() {
 											background: "rgba(255, 255, 255, 0.1)",
 											color: "#fff",
 											// borderRadius: "8px",
+
+											[theme.breakpoints.down("sm")]: {
+												color: "inherit",
+												background: "rgba(0, 0, 0, 0.1) !important",
+											},
 										}),
 									}}
 								>
